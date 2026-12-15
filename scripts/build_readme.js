@@ -151,7 +151,7 @@ Testamos o modelo em casos reais do pack KeyCore:
 | **Micro-Texto (\`KC08-10\`)** | Letras de \`@keycoretechhub\` e checkboxes com perda de contraste | Micro-tipografia perfeitamente legível |
 | **Tipografia Grande (\`KC10-02\`)** | Transição azul-branco do "TEMPO" com névoa cinzenta | Cor sólida e contraste nítido de 1 pixel |
 
-> 🖥️ **Visualizador Interativo:** Para arrastar o slider antes/depois no navegador, abra [\`index.html\`](index.html).
+> Abra o [comparador do acervo](https://keycoresh.github.io/stickers-keycore/#acervo) e mova o controle para ver a restauração.
 
 ---
 
@@ -198,7 +198,7 @@ ${galleryMarkdown}
 
 \`\`\`
 .
-├── README.md                                          # Documentação completa e galeria
+├── ACERVO-2026.md                                     # Documentação completa e galeria
 ├── index.html                                         # App interativo com split-slider antes/depois
 ├── enhance_all_stickers.sh                            # Script shell de lote com GPU
 ├── enhance_all_stickers.py                            # Script python alternativo
@@ -232,8 +232,8 @@ ${galleryMarkdown}
 Feito com 💙 pelo time de engenharia e design da **KeyCore Tech Hub**.
 `;
 
-  fs.writeFileSync(path.join(base, 'README.md'), readmeContent, 'utf8');
-  console.log('README.md generated successfully with all 146 stickers!');
+  fs.writeFileSync(path.join(base, 'ACERVO-2026.md'), readmeContent, 'utf8');
+  console.log('ACERVO-2026.md generated successfully with all 146 stickers!');
 }
 
 generateReadme();
