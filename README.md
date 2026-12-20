@@ -1,3 +1,39 @@
+# Korino 2027 · Do papel pra pista
+
+O Korino pegou uma folha de papel, dobrou um avião e saiu pra testar. No caminho, encontrou um bug, botou um robô pra funcionar e ainda arrumou tempo pra um café.
+
+**[Abrir a galeria](https://keycoresh.github.io/stickers-keycore/)** · [Baixar os 12 PNGs](https://keycoresh.github.io/stickers-keycore/korino-2027/Korino-2027-PNG.zip) · [Imprimir em A4](https://keycoresh.github.io/stickers-keycore/korino-2027/Korino-2027-A4.pdf) · [Acervo com 146 adesivos](https://keycoresh.github.io/stickers-keycore/acervo-2026.html#catalogo)
+
+<p align="center">
+  <a href="korino-2027/png/01-opa-sou-o-korino.png"><img width="23%" alt="Opa, sou o Korino!" src="korino-2027/png/01-opa-sou-o-korino.png"></a>
+  <a href="korino-2027/png/02-bora-testar.png"><img width="23%" alt="Bora testar?" src="korino-2027/png/02-bora-testar.png"></a>
+  <a href="korino-2027/png/03-do-papel-pra-pista.png"><img width="23%" alt="Do papel pra pista" src="korino-2027/png/03-do-papel-pra-pista.png"></a>
+  <a href="korino-2027/png/04-de-0-a-100.png"><img width="23%" alt="De 0 a 100" src="korino-2027/png/04-de-0-a-100.png"></a>
+</p>
+
+<p align="center">
+  <a href="korino-2027/png/05-so-mais-um-commit.png"><img width="23%" alt="Só mais um commit" src="korino-2027/png/05-so-mais-um-commit.png"></a>
+  <a href="korino-2027/png/06-cade-o-bug-visse.png"><img width="23%" alt="Cadê o bug, visse?" src="korino-2027/png/06-cade-o-bug-visse.png"></a>
+  <a href="korino-2027/png/07-oxe-era-o-cache.png"><img width="23%" alt="Oxe, era o cache!" src="korino-2027/png/07-oxe-era-o-cache.png"></a>
+  <a href="korino-2027/png/08-passou-de-primeira.png"><img width="23%" alt="Passou de primeira!" src="korino-2027/png/08-passou-de-primeira.png"></a>
+</p>
+
+<p align="center">
+  <a href="korino-2027/png/09-ta-no-ar-recife.png"><img width="23%" alt="Tá no ar, Recife!" src="korino-2027/png/09-ta-no-ar-recife.png"></a>
+  <a href="korino-2027/png/10-bora-automatizar.png"><img width="23%" alt="Bora automatizar?" src="korino-2027/png/10-bora-automatizar.png"></a>
+  <a href="korino-2027/png/11-pausa-pro-cafe.png"><img width="23%" alt="Pausa pro café" src="korino-2027/png/11-pausa-pro-cafe.png"></a>
+  <a href="korino-2027/png/12-tecnologia-que-devolve-tempo.png"><img width="23%" alt="Tecnologia que devolve tempo" src="korino-2027/png/12-tecnologia-que-devolve-tempo.png"></a>
+</p>
+
+Os [12 adesivos da série](korino-2027/) têm fundo transparente e borda branca. A cartela A4 reserva 5 × 5 cm para cada imagem. Imprima em tamanho real e recorte pelo contorno branco.
+
+**Outras coleções** · [Recife em Código, 24 adesivos e 12 cartas](https://github.com/KeyCoreSH/stickers-keycore/tree/feat/colecao-keycore-2027/colecao-2027) · [Galeria clássica de 2026](https://keycoresh.github.io/stickers-keycore/acervo-2026.html) · [Arquivos do mascote 3D](corino/)
+
+**KeyCore Tech Hub** · Tecnologia que devolve tempo.
+
+---
+
+<!-- acervo-2026 -->
 # 🚀 KeyCore Stickers HD — 146 Adesivos Transparentes em Ultra Resolução (8K / 300+ DPI)
 
 <div align="center">
@@ -72,7 +108,7 @@ Testamos o modelo em casos reais do pack KeyCore:
 | **Micro-Texto (`KC08-10`)** | Letras de `@keycoretechhub` e checkboxes com perda de contraste | Micro-tipografia perfeitamente legível |
 | **Tipografia Grande (`KC10-02`)** | Transição azul-branco do "TEMPO" com névoa cinzenta | Cor sólida e contraste nítido de 1 pixel |
 
-> 🖥️ **Visualizador Interativo:** Para arrastar o slider antes/depois no navegador, abra [`index.html`](index.html).
+> 🖥️ **Visualizador Interativo:** Para arrastar o slider antes/depois no navegador, abra [`acervo-2026.html`](acervo-2026.html).
 
 ---
 

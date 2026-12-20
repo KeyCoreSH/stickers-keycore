@@ -1,0 +1,52 @@
+Korino 2027 | Do papel pra pista
+KeyCore Tech Hub • Recife, PE
+Tecnologia que devolve tempo.
+
+01   Opa, sou o Korino!
+     Korino acena com uma bolsa a tiracolo e um coração em pixel art.
+
+02   Bora testar?
+     Korino experimenta um botão verde na placa de um protótipo.
+
+03   Do papel pra pista
+     Korino voa num avião de papel com um rastro de velocidade.
+
+04   De 0 a 100
+     Korino pilota um kart com uma bandeira quadriculada.
+
+05   Só mais um commit
+     Korino programa de óculos com café ao lado do notebook.
+
+06   Cadê o bug, visse?
+     Korino usa uma lupa e um chapéu de detetive para encontrar um inseto rosa.
+
+07   Oxe, era o cache!
+     Korino arregala os olhos entre raios e chips de memória.
+
+08   Passou de primeira!
+     Korino comemora com confetes e um selo de aprovação.
+
+09   Tá no ar, Recife!
+     Korino sobrevoa o casario do Recife com uma sombrinha de frevo.
+
+10   Bora automatizar?
+     Korino monta um robô com uma placa na bancada de eletrônica.
+
+11   Pausa pro café
+     Korino abraça uma caneca roxa de café.
+
+12   Tecnologia que devolve tempo
+     Korino segura um despertador entre dois corações.
+
+12 arquivos PNG com transparência. Cada arquivo tem 627 × 627 pixels.
+Para imprimir, reserve até 5 cm de lado por imagem. A borda branca faz
+parte do adesivo. Para recorte manual, acompanhe o contorno externo.
+A folha A4 está em https://keycoresh.github.io/stickers-keycore/korino-2027/Korino-2027-A4.pdf
+
+Personagem da KeyCore Tech Hub, adaptado para ilustrações em 2D com
+novas poses e frases. O projeto original usa o nome histórico Corino.
+Origem: https://github.com/KeyCoreSH/stickers-keycore/tree/main/corino
+Licença do personagem: CC BY 4.0, https://creativecommons.org/licenses/by/4.0/
+A marca e o logotipo KeyCore pertencem à KeyCore Tech Hub.
+
+https://keycoresh.github.io/stickers-keycore/
