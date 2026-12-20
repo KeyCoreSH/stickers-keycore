@@ -151,7 +151,7 @@ Testamos o modelo em casos reais do pack KeyCore:
 | **Micro-Texto (\`KC08-10\`)** | Letras de \`@keycoretechhub\` e checkboxes com perda de contraste | Micro-tipografia perfeitamente legível |
 | **Tipografia Grande (\`KC10-02\`)** | Transição azul-branco do "TEMPO" com névoa cinzenta | Cor sólida e contraste nítido de 1 pixel |
 
-> 🖥️ **Visualizador Interativo:** Para arrastar o slider antes/depois no navegador, abra [\`index.html\`](index.html).
+> 🖥️ **Visualizador Interativo:** Para arrastar o slider antes/depois no navegador, abra [\`acervo-2026.html\`](acervo-2026.html).
 
 ---
 
@@ -232,7 +232,13 @@ ${galleryMarkdown}
 Feito com 💙 pelo time de engenharia e design da **KeyCore Tech Hub**.
 `;
 
-  fs.writeFileSync(path.join(base, 'README.md'), readmeContent, 'utf8');
+  // O índice gerado a partir do CSV cobre somente o acervo de 2026.
+  const output = path.join(base, 'README.md');
+  const previous = fs.existsSync(output) ? fs.readFileSync(output, 'utf8') : '';
+  const marker = '<!-- acervo-2026 -->';
+  const at = previous.indexOf(marker);
+  const intro = at < 0 ? '' : previous.slice(0, at + marker.length) + '\n';
+  fs.writeFileSync(output, intro + readmeContent, 'utf8');
   console.log('README.md generated successfully with all 146 stickers!');
 }
 
