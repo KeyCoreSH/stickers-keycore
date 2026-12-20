@@ -1,8 +1,31 @@
-# Korino 2027 · Do papel pra pista
+# Korino 2027 · 24 adesivos
+
+[Ver a galeria](https://keycoresh.github.io/stickers-keycore/) · [Volume 2](https://keycoresh.github.io/stickers-keycore/#adesivos) · [Volume 1](https://keycoresh.github.io/stickers-keycore/#serie-1)
+
+## Volume 2 · Eita, piscou!
+
+[Baixar em ZIP](Korino-2027-Vol-2-PNG.zip) · [Abrir a cartela A4](Korino-2027-Vol-2-A4.pdf)
+
+| Tema | Adesivo | Cena |
+| --- | --- | --- |
+| Na bancada | [Bora tirar do papel?](png/13-bora-tirar-do-papel.png) | Korino desenha um foguete que salta do papel. |
+| Na bancada | [Tive uma ideia!](png/14-tive-uma-ideia.png) | Korino ergue uma lâmpada acesa com um sorriso. |
+| Na bancada | [Eita, piscou!](png/15-eita-piscou.png) | Korino comemora o primeiro LED aceso na protoboard. |
+| Na bancada | [Tá vivo!](png/16-ta-vivo.png) | Korino abraça um robô de brinquedo. |
+| Vida de dev | [Na minha máquina roda](png/17-na-minha-maquina-roda.png) | Korino mostra o notebook e um patinho de borracha. |
+| Vida de dev | [Me manda o log](png/18-me-manda-o-log.png) | Korino investiga uma tira enorme de registros. |
+| Vida de dev | [Calma, tô pensando](png/19-calma-to-pensando.png) | Korino usa fones e pensa com a pata no queixo. |
+| Vida de dev | [Pode dar merge!](png/20-pode-dar-merge.png) | Korino comemora a união de duas versões do código. |
+| No ritmo do Korino | [Oxe, já foi?](png/21-oxe-ja-foi.png) | Korino dispara de skate com o boné virado. |
+| No ritmo do Korino | [Feito no Recife](png/22-feito-no-recife.png) | Korino toca uma alfaia junto ao casario do Recife. |
+| No ritmo do Korino | [Deixa comigo!](png/23-deixa-comigo.png) | Korino carrega uma caixa de ferramentas e uma chave de boca. |
+| No ritmo do Korino | [Sobrou tempo!](png/24-sobrou-tempo.png) | Korino descansa na rede com uma água de coco. |
+
+## Volume 1 · Do papel pra pista
 
 [Ver a coleção](https://keycoresh.github.io/stickers-keycore/) · [Baixar em ZIP](Korino-2027-PNG.zip) · [Abrir a cartela A4](Korino-2027-A4.pdf)
 
-| Série | Adesivo | Cena |
+| Tema | Adesivo | Cena |
 | --- | --- | --- |
 | Do papel pra pista | [Opa, sou o Korino!](png/01-opa-sou-o-korino.png) | Korino acena com uma bolsa a tiracolo e um coração em pixel art. |
 | Do papel pra pista | [Bora testar?](png/02-bora-testar.png) | Korino experimenta um botão verde na placa de um protótipo. |
@@ -19,7 +42,7 @@
 
 ## Impressão
 
-Cada PNG tem 627 × 627 px, fundo transparente e uma borda branca. A folha A4 tem três colunas por quatro linhas e reserva 50 × 50 mm por arte, cerca de 319 ppi. O desenho ocupa um pouco menos por causa da margem transparente. Use tamanho real (100%) e recorte ao redor da borda. O PDF foi preparado para recorte manual. Para corte em plotter, a gráfica precisa preparar a faca.
+Os PNGs têm fundo transparente e borda branca. O volume 2 usa 656 × 656 px e o volume 1 usa 627 × 627 px. Cada cartela A4 tem três colunas por quatro linhas e reserva 50 × 50 mm por arte, cerca de 333 ppi no segundo volume e 319 ppi no primeiro. O desenho ocupa um pouco menos por causa da margem transparente. Use tamanho real (100%) e recorte ao redor da borda. O PDF foi preparado para recorte manual. Para corte em plotter, a gráfica precisa preparar a faca.
 
 ## Créditos
 

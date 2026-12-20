@@ -1,5 +1,8 @@
 (() => {
   const art = Array.from(document.querySelectorAll('.art'));
+  // Os lançamentos aparecem primeiro na página. As setas seguem a numeração da coleção.
+  const sequence = item => Number(item.href.split('/').pop().split('-')[0]);
+  art.sort((a,b) => sequence(a) - sequence(b));
   const modal = document.querySelector('dialog');
   if (!modal || typeof modal.showModal !== 'function') return;
 
