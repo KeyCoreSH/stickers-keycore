@@ -125,3 +125,8 @@ body:has(dialog[open]){overflow:hidden}
 .print .actions{margin-top:0;flex-shrink:0}
 @media(max-width:960px){.print{align-items:flex-start;flex-direction:column;gap:18px}}
 @media(max-width:365px){.print .actions{width:100%}nav{gap:11px}.mark{width:88px}}
+
+.theme-list{color:var(--gray);font-size:16px;margin-top:10px}
+nav a{white-space:nowrap}
+@media(max-width:405px){.bar{gap:9px}.mark{width:92px}nav{gap:12px;font-size:12px}}
+@media(max-width:350px){.mark{width:77px}nav{gap:9px}}

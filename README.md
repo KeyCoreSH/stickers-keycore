@@ -1,6 +1,39 @@
-# Korino 2027 · 24 adesivos
+# Korino 2027 · 36 adesivos
 
-**[Abrir a galeria](https://keycoresh.github.io/stickers-keycore/)** · [Volume 2](https://keycoresh.github.io/stickers-keycore/#adesivos) · [Volume 1](https://keycoresh.github.io/stickers-keycore/#serie-1) · [Acervo com 146 adesivos](https://keycoresh.github.io/stickers-keycore/acervo-2026.html#catalogo)
+**[Abrir a galeria](https://keycoresh.github.io/stickers-keycore/)** · [Volume 3](https://keycoresh.github.io/stickers-keycore/#serie-3) · [Volume 2](https://keycoresh.github.io/stickers-keycore/#serie-2) · [Volume 1](https://keycoresh.github.io/stickers-keycore/#serie-1) · [Acervo com 146 adesivos](https://keycoresh.github.io/stickers-keycore/acervo-2026.html#catalogo)
+
+## Volume 3 · Repetiu? Virou bot!
+
+Korino botou o robô pra trabalhar e foi pro frevo. Na volta, só mudou uma linha. Quem é dev já sabe o resto.
+
+[Baixar os 12 PNGs do volume 3](https://keycoresh.github.io/stickers-keycore/korino-2027/Korino-2027-Vol-3-PNG.zip) · [Cartela A4 do volume 3](https://keycoresh.github.io/stickers-keycore/korino-2027/Korino-2027-Vol-3-A4.pdf)
+
+### IA
+
+<p align="center">
+  <a href="korino-2027/png/25-a-ia-viajou.png"><img width="23%" alt="A IA viajou!" src="korino-2027/png/25-a-ia-viajou.png"></a>
+  <a href="korino-2027/png/26-faltou-contexto.png"><img width="23%" alt="Faltou contexto!" src="korino-2027/png/26-faltou-contexto.png"></a>
+  <a href="korino-2027/png/27-prompt-no-capricho.png"><img width="23%" alt="Prompt no capricho!" src="korino-2027/png/27-prompt-no-capricho.png"></a>
+  <a href="korino-2027/png/28-oxe-sem-tokens.png"><img width="23%" alt="Oxe, sem tokens?" src="korino-2027/png/28-oxe-sem-tokens.png"></a>
+</p>
+
+### Automação
+
+<p align="center">
+  <a href="korino-2027/png/29-repetiu-virou-bot.png"><img width="23%" alt="Repetiu? Virou bot!" src="korino-2027/png/29-repetiu-virou-bot.png"></a>
+  <a href="korino-2027/png/30-meu-cron-nao-dorme.png"><img width="23%" alt="Meu cron não dorme" src="korino-2027/png/30-meu-cron-nao-dorme.png"></a>
+  <a href="korino-2027/png/31-tchau-copia-e-cola.png"><img width="23%" alt="Tchau, copia e cola!" src="korino-2027/png/31-tchau-copia-e-cola.png"></a>
+  <a href="korino-2027/png/32-bot-ligado-eu-no-frevo.png"><img width="23%" alt="Bot ligado, eu no frevo!" src="korino-2027/png/32-bot-ligado-eu-no-frevo.png"></a>
+</p>
+
+### Vida de dev
+
+<p align="center">
+  <a href="korino-2027/png/33-so-mudei-uma-linha.png"><img width="23%" alt="Só mudei uma linha" src="korino-2027/png/33-so-mudei-uma-linha.png"></a>
+  <a href="korino-2027/png/34-era-uma-virgula.png"><img width="23%" alt="Era uma vírgula!" src="korino-2027/png/34-era-uma-virgula.png"></a>
+  <a href="korino-2027/png/35-deploy-na-sexta.png"><img width="23%" alt="Deploy na sexta?" src="korino-2027/png/35-deploy-na-sexta.png"></a>
+  <a href="korino-2027/png/36-e-feature-visse.png"><img width="23%" alt="É feature, visse?" src="korino-2027/png/36-e-feature-visse.png"></a>
+</p>
 
 ## Volume 2 · Eita, piscou!
 
@@ -56,7 +89,7 @@ O Korino pegou uma folha de papel, dobrou um avião e saiu pra testar. No caminh
   <a href="korino-2027/png/12-tecnologia-que-devolve-tempo.png"><img width="23%" alt="Tecnologia que devolve tempo" src="korino-2027/png/12-tecnologia-que-devolve-tempo.png"></a>
 </p>
 
-Os [24 adesivos das duas séries](korino-2027/) têm fundo transparente e borda branca. Cada cartela A4 reserva 5 × 5 cm para cada imagem. Imprima em tamanho real e recorte pelo contorno branco.
+Os [36 adesivos das três séries](korino-2027/) têm fundo transparente e borda branca. Cada cartela A4 reserva 5 × 5 cm para cada imagem. Imprima em tamanho real e recorte pelo contorno branco.
 
 **Outras coleções** · [Recife em Código, 24 adesivos e 12 cartas](https://github.com/KeyCoreSH/stickers-keycore/tree/feat/colecao-keycore-2027/colecao-2027) · [Galeria clássica de 2026](https://keycoresh.github.io/stickers-keycore/acervo-2026.html) · [Arquivos do mascote 3D](corino/)
 

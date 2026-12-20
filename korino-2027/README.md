@@ -1,6 +1,25 @@
-# Korino 2027 · 24 adesivos
+# Korino 2027 · 36 adesivos
 
-[Ver a galeria](https://keycoresh.github.io/stickers-keycore/) · [Volume 2](https://keycoresh.github.io/stickers-keycore/#adesivos) · [Volume 1](https://keycoresh.github.io/stickers-keycore/#serie-1)
+[Ver a galeria](https://keycoresh.github.io/stickers-keycore/) · [Volume 3](https://keycoresh.github.io/stickers-keycore/#serie-3) · [Volume 2](https://keycoresh.github.io/stickers-keycore/#serie-2) · [Volume 1](https://keycoresh.github.io/stickers-keycore/#serie-1)
+
+## Volume 3 · Repetiu? Virou bot!
+
+[Baixar em ZIP](Korino-2027-Vol-3-PNG.zip) · [Abrir a cartela A4](Korino-2027-Vol-3-A4.pdf)
+
+| Tema | Adesivo | Cena |
+| --- | --- | --- |
+| IA | [A IA viajou!](png/25-a-ia-viajou.png) | Korino desconfia de um peixe que anda de bicicleta numa resposta da IA. |
+| IA | [Faltou contexto!](png/26-faltou-contexto.png) | Korino procura onde encaixar a última peça do quebra-cabeça. |
+| IA | [Prompt no capricho!](png/27-prompt-no-capricho.png) | De chapéu de chef, Korino tempera o prompt com um pouco de brilho. |
+| IA | [Oxe, sem tokens?](png/28-oxe-sem-tokens.png) | Korino abre a carteira e vê seu último token voar. |
+| Automação | [Repetiu? Virou bot!](png/29-repetiu-virou-bot.png) | Korino apresenta o robô que assumiu a tarefa repetitiva. |
+| Automação | [Meu cron não dorme](png/30-meu-cron-nao-dorme.png) | Korino dorme enquanto o despertador robótico fica de plantão. |
+| Automação | [Tchau, copia e cola!](png/31-tchau-copia-e-cola.png) | Korino se despede das teclas C e V que saíram voando. |
+| Automação | [Bot ligado, eu no frevo!](png/32-bot-ligado-eu-no-frevo.png) | Enquanto o robô digita, Korino cai no frevo com sua sombrinha. |
+| Vida de dev | [Só mudei uma linha](png/33-so-mudei-uma-linha.png) | Korino aperta uma tecla e sai fumaça do computador. |
+| Vida de dev | [Era uma vírgula!](png/34-era-uma-virgula.png) | Korino ergue a vírgula que faltava como um troféu. |
+| Vida de dev | [Deploy na sexta?](png/35-deploy-na-sexta.png) | Korino pensa duas vezes antes de apertar o botão vermelho. |
+| Vida de dev | [É feature, visse?](png/36-e-feature-visse.png) | De óculos escuros, Korino apresenta um bug de coroa. |
 
 ## Volume 2 · Eita, piscou!
 
@@ -42,7 +61,7 @@
 
 ## Impressão
 
-Os PNGs têm fundo transparente e borda branca. O volume 2 usa 656 × 656 px e o volume 1 usa 627 × 627 px. Cada cartela A4 tem três colunas por quatro linhas e reserva 50 × 50 mm por arte, cerca de 333 ppi no segundo volume e 319 ppi no primeiro. O desenho ocupa um pouco menos por causa da margem transparente. Use tamanho real (100%) e recorte ao redor da borda. O PDF foi preparado para recorte manual. Para corte em plotter, a gráfica precisa preparar a faca.
+Os PNGs têm fundo transparente e borda branca. Os volumes 2 e 3 usam 656 × 656 px e o volume 1 usa 627 × 627 px. Cada cartela A4 tem três colunas por quatro linhas e reserva 50 × 50 mm por arte, cerca de 333 ppi no segundo e no terceiro volumes e 319 ppi no primeiro. O desenho ocupa um pouco menos por causa da margem transparente. Use tamanho real (100%) e recorte ao redor da borda. O PDF foi preparado para recorte manual. Para corte em plotter, a gráfica precisa preparar a faca.
 
 ## Créditos
 
