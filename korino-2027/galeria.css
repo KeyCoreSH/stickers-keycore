@@ -121,3 +121,7 @@ body:has(dialog[open]){overflow:hidden}
 }
 @media(max-width:365px){.actions .btn{width:100%}.mark{width:95px}}
 @media(prefers-reduced-motion:reduce){.art img{transition:none}.art:hover img{transform:none}}
+
+.print .actions{margin-top:0;flex-shrink:0}
+@media(max-width:960px){.print{align-items:flex-start;flex-direction:column;gap:18px}}
+@media(max-width:365px){.print .actions{width:100%}nav{gap:11px}.mark{width:88px}}

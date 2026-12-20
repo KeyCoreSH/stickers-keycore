@@ -1,4 +1,35 @@
-# Korino 2027 · Do papel pra pista
+# Korino 2027 · 24 adesivos
+
+**[Abrir a galeria](https://keycoresh.github.io/stickers-keycore/)** · [Volume 2](https://keycoresh.github.io/stickers-keycore/#adesivos) · [Volume 1](https://keycoresh.github.io/stickers-keycore/#serie-1) · [Acervo com 146 adesivos](https://keycoresh.github.io/stickers-keycore/acervo-2026.html#catalogo)
+
+## Volume 2 · Eita, piscou!
+
+O primeiro LED acendeu. O código rodou. E o Korino arrumou tempo até pra uma rede. Chegaram mais 12 adesivos da KeyCore.
+
+[Baixar os 12 PNGs do volume 2](https://keycoresh.github.io/stickers-keycore/korino-2027/Korino-2027-Vol-2-PNG.zip) · [Cartela A4 do volume 2](https://keycoresh.github.io/stickers-keycore/korino-2027/Korino-2027-Vol-2-A4.pdf)
+
+<p align="center">
+  <a href="korino-2027/png/13-bora-tirar-do-papel.png"><img width="23%" alt="Bora tirar do papel?" src="korino-2027/png/13-bora-tirar-do-papel.png"></a>
+  <a href="korino-2027/png/14-tive-uma-ideia.png"><img width="23%" alt="Tive uma ideia!" src="korino-2027/png/14-tive-uma-ideia.png"></a>
+  <a href="korino-2027/png/15-eita-piscou.png"><img width="23%" alt="Eita, piscou!" src="korino-2027/png/15-eita-piscou.png"></a>
+  <a href="korino-2027/png/16-ta-vivo.png"><img width="23%" alt="Tá vivo!" src="korino-2027/png/16-ta-vivo.png"></a>
+</p>
+
+<p align="center">
+  <a href="korino-2027/png/17-na-minha-maquina-roda.png"><img width="23%" alt="Na minha máquina roda" src="korino-2027/png/17-na-minha-maquina-roda.png"></a>
+  <a href="korino-2027/png/18-me-manda-o-log.png"><img width="23%" alt="Me manda o log" src="korino-2027/png/18-me-manda-o-log.png"></a>
+  <a href="korino-2027/png/19-calma-to-pensando.png"><img width="23%" alt="Calma, tô pensando" src="korino-2027/png/19-calma-to-pensando.png"></a>
+  <a href="korino-2027/png/20-pode-dar-merge.png"><img width="23%" alt="Pode dar merge!" src="korino-2027/png/20-pode-dar-merge.png"></a>
+</p>
+
+<p align="center">
+  <a href="korino-2027/png/21-oxe-ja-foi.png"><img width="23%" alt="Oxe, já foi?" src="korino-2027/png/21-oxe-ja-foi.png"></a>
+  <a href="korino-2027/png/22-feito-no-recife.png"><img width="23%" alt="Feito no Recife" src="korino-2027/png/22-feito-no-recife.png"></a>
+  <a href="korino-2027/png/23-deixa-comigo.png"><img width="23%" alt="Deixa comigo!" src="korino-2027/png/23-deixa-comigo.png"></a>
+  <a href="korino-2027/png/24-sobrou-tempo.png"><img width="23%" alt="Sobrou tempo!" src="korino-2027/png/24-sobrou-tempo.png"></a>
+</p>
+
+## Volume 1 · Do papel pra pista
 
 O Korino pegou uma folha de papel, dobrou um avião e saiu pra testar. No caminho, encontrou um bug, botou um robô pra funcionar e ainda arrumou tempo pra um café.
 
@@ -25,7 +56,7 @@ O Korino pegou uma folha de papel, dobrou um avião e saiu pra testar. No caminh
   <a href="korino-2027/png/12-tecnologia-que-devolve-tempo.png"><img width="23%" alt="Tecnologia que devolve tempo" src="korino-2027/png/12-tecnologia-que-devolve-tempo.png"></a>
 </p>
 
-Os [12 adesivos da série](korino-2027/) têm fundo transparente e borda branca. A cartela A4 reserva 5 × 5 cm para cada imagem. Imprima em tamanho real e recorte pelo contorno branco.
+Os [24 adesivos das duas séries](korino-2027/) têm fundo transparente e borda branca. Cada cartela A4 reserva 5 × 5 cm para cada imagem. Imprima em tamanho real e recorte pelo contorno branco.
 
 **Outras coleções** · [Recife em Código, 24 adesivos e 12 cartas](https://github.com/KeyCoreSH/stickers-keycore/tree/feat/colecao-keycore-2027/colecao-2027) · [Galeria clássica de 2026](https://keycoresh.github.io/stickers-keycore/acervo-2026.html) · [Arquivos do mascote 3D](corino/)
 

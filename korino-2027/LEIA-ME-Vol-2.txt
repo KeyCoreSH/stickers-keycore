@@ -1,0 +1,50 @@
+Korino 2027 | Vol. 2 • Eita, piscou!
+KeyCore Tech Hub • Recife, PE
+Tecnologia que devolve tempo.
+
+13   Bora tirar do papel?
+     Korino desenha um foguete que salta do papel.
+
+14   Tive uma ideia!
+     Korino ergue uma lâmpada acesa com um sorriso.
+
+15   Eita, piscou!
+     Korino comemora o primeiro LED aceso na protoboard.
+
+16   Tá vivo!
+     Korino abraça um robô de brinquedo.
+
+17   Na minha máquina roda
+     Korino mostra o notebook e um patinho de borracha.
+
+18   Me manda o log
+     Korino investiga uma tira enorme de registros.
+
+19   Calma, tô pensando
+     Korino usa fones e pensa com a pata no queixo.
+
+20   Pode dar merge!
+     Korino comemora a união de duas versões do código.
+
+21   Oxe, já foi?
+     Korino dispara de skate com o boné virado.
+
+22   Feito no Recife
+     Korino toca uma alfaia junto ao casario do Recife.
+
+23   Deixa comigo!
+     Korino carrega uma caixa de ferramentas e uma chave de boca.
+
+24   Sobrou tempo!
+     Korino descansa na rede com uma água de coco.
+
+12 arquivos PNG com transparência. Para imprimir, reserve até 5 cm
+de lado por imagem. A borda branca faz parte do adesivo.
+A cartela A4 para recorte manual está em https://keycoresh.github.io/stickers-keycore/korino-2027/Korino-2027-Vol-2-A4.pdf
+Veja as duas séries em https://keycoresh.github.io/stickers-keycore/
+
+Personagem da KeyCore Tech Hub adaptado para ilustrações em 2D
+com novas poses e frases. O projeto original usa o nome histórico Corino.
+Origem: https://github.com/KeyCoreSH/stickers-keycore/tree/main/corino
+Licença do personagem: CC BY 4.0, https://creativecommons.org/licenses/by/4.0/
+A marca e o logotipo KeyCore pertencem à KeyCore Tech Hub.
