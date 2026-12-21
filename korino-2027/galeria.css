@@ -130,3 +130,5 @@ body:has(dialog[open]){overflow:hidden}
 nav a{white-space:nowrap}
 @media(max-width:405px){.bar{gap:9px}.mark{width:92px}nav{gap:12px;font-size:12px}}
 @media(max-width:350px){.mark{width:77px}nav{gap:9px}}
+
+@media(max-width:480px){.bar{height:auto;flex-flow:column;gap:10px;padding:14px 0 8px}.mark{width:112px}nav{justify-content:space-between;width:100%;font-size:13px;gap:4px}nav a{padding:9px 2px}}

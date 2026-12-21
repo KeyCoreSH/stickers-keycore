@@ -1,6 +1,25 @@
-# Korino 2027 · 36 adesivos
+# Korino 2027 · 48 adesivos
 
-[Ver a galeria](https://keycoresh.github.io/stickers-keycore/) · [Volume 3](https://keycoresh.github.io/stickers-keycore/#serie-3) · [Volume 2](https://keycoresh.github.io/stickers-keycore/#serie-2) · [Volume 1](https://keycoresh.github.io/stickers-keycore/#serie-1)
+[Ver a galeria](https://keycoresh.github.io/stickers-keycore/) · [Volume 4](https://keycoresh.github.io/stickers-keycore/#serie-4) · [Volume 3](https://keycoresh.github.io/stickers-keycore/#serie-3) · [Volume 2](https://keycoresh.github.io/stickers-keycore/#serie-2) · [Volume 1](https://keycoresh.github.io/stickers-keycore/#serie-1)
+
+## Volume 4 · Oxe, virei 3D!
+
+[Baixar em ZIP](Korino-2027-Vol-4-PNG.zip) · [Abrir a cartela A4](Korino-2027-Vol-4-A4.pdf)
+
+| Tema | Adesivo | Cena |
+| --- | --- | --- |
+| IA | [A IA jurou!](png/37-a-ia-jurou.png) | Korino desconfia do robô que apareceu com um nariz de madeira comprido. |
+| IA | [Cadê a fonte?](png/38-cade-a-fonte.png) | Korino investiga uma fonte de água com a lupa. |
+| IA | [Calma, IA!](png/39-calma-ia.png) | Korino tenta frear o robô que digita sem parar. |
+| IA | [Modelo treinado!](png/40-modelo-treinado.png) | Korino levanta uma barra de musculação com pesos de chip. |
+| Automação | [Café via API!](png/41-cafe-via-api.png) | Um braço robótico serve café na caneca do Korino. |
+| Automação | [Que loop é esse?](png/42-que-loop-e-esse.png) | Korino fica tonto entre duas setas que dão voltas. |
+| Automação | [Chama o bot!](png/43-chama-o-bot.png) | Korino usa um megafone para chamar o robô. |
+| Automação | [Fluxo arretado!](png/44-fluxo-arretado.png) | De óculos escuros, Korino surfa numa onda de automação. |
+| Vida de dev e bancada | [Oxe, virei 3D!](png/45-oxe-virei-3d.png) | Korino descobre uma miniatura sua saindo da impressora 3D. |
+| Vida de dev e bancada | [Era o cabo!](png/46-era-o-cabo.png) | Korino mostra o cabo que estava solto. |
+| Vida de dev e bancada | [Compila, meu fi!](png/47-compila-meu-fi.png) | Korino torce para a barra de progresso chegar ao fim. |
+| Vida de dev e bancada | [Tem backup, né?](png/48-tem-backup-ne.png) | Korino agarra o disco enquanto o servidor pega fogo. |
 
 ## Volume 3 · Repetiu? Virou bot!
 
@@ -61,7 +80,7 @@
 
 ## Impressão
 
-Os PNGs têm fundo transparente e borda branca. Os volumes 2 e 3 usam 656 × 656 px e o volume 1 usa 627 × 627 px. Cada cartela A4 tem três colunas por quatro linhas e reserva 50 × 50 mm por arte, cerca de 333 ppi no segundo e no terceiro volumes e 319 ppi no primeiro. O desenho ocupa um pouco menos por causa da margem transparente. Use tamanho real (100%) e recorte ao redor da borda. O PDF foi preparado para recorte manual. Para corte em plotter, a gráfica precisa preparar a faca.
+Os PNGs têm fundo transparente e borda branca. Os volumes 2, 3 e 4 usam 656 × 656 px e o volume 1 usa 627 × 627 px. Cada cartela A4 tem três colunas por quatro linhas e reserva 50 × 50 mm por arte, cerca de 333 ppi nos volumes 2 a 4 e 319 ppi no primeiro. O desenho ocupa um pouco menos por causa da margem transparente. Use tamanho real (100%) e recorte ao redor da borda. O PDF foi preparado para recorte manual. Para corte em plotter, a gráfica precisa preparar a faca.
 
 ## Créditos
 
