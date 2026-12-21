@@ -1,4 +1,0 @@
-interface:
-  display_name: "Corino da KeyCore"
-  short_description: "Escolha e integre as animações 3D do Corino."
-  default_prompt: "Use $corino-animations para ligar os estados do meu agente às animações do Corino."

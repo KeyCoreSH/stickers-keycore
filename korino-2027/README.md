@@ -65,6 +65,6 @@ Os PNGs têm fundo transparente e borda branca. Os volumes 2 e 3 usam 656 × 656
 
 ## Créditos
 
-Korino é o mascote da KeyCore Tech Hub. Esta série adapta o [personagem original](../corino/), registrado anteriormente como Corino, em ilustrações 2D com novas poses, objetos, frases e lettering. O personagem é distribuído pela KeyCore sob [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). [Créditos e licenças](../corino/LICENCAS.md).
+Korino é o mascote da KeyCore Tech Hub. Esta série adapta o [personagem original](https://github.com/KeyCoreSH/korino), registrado anteriormente como Corino, em ilustrações 2D com novas poses, objetos, frases e lettering. O personagem é distribuído pela KeyCore sob [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). [Créditos e licenças](https://github.com/KeyCoreSH/korino/blob/main/LICENCAS.md).
 
 A marca e o logotipo são da KeyCore Tech Hub. A galeria usa a fonte [Manrope](marca/OFL.txt). Os arquivos de marca vêm da [coleção Recife em Código](https://github.com/KeyCoreSH/stickers-keycore/tree/feat/colecao-keycore-2027/colecao-2027/marca).
