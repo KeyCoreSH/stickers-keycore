@@ -91,7 +91,7 @@ O Korino pegou uma folha de papel, dobrou um avião e saiu pra testar. No caminh
 
 Os [36 adesivos das três séries](korino-2027/) têm fundo transparente e borda branca. Cada cartela A4 reserva 5 × 5 cm para cada imagem. Imprima em tamanho real e recorte pelo contorno branco.
 
-**Outras coleções** · [Recife em Código, 24 adesivos e 12 cartas](https://github.com/KeyCoreSH/stickers-keycore/tree/feat/colecao-keycore-2027/colecao-2027) · [Galeria clássica de 2026](https://keycoresh.github.io/stickers-keycore/acervo-2026.html) · [Arquivos do mascote 3D](corino/)
+**Outras coleções** · [Recife em Código, 24 adesivos e 12 cartas](https://github.com/KeyCoreSH/stickers-keycore/tree/feat/colecao-keycore-2027/colecao-2027) · [Galeria clássica de 2026](https://keycoresh.github.io/stickers-keycore/acervo-2026.html) · [Arquivos do mascote 3D](https://github.com/KeyCoreSH/korino)
 
 **KeyCore Tech Hub** · Tecnologia que devolve tempo.
 
